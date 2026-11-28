@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:07:51.907150",
+  "generated_at": "2026-11-28T19:59:40.056444",
   "version": "3.112",
   "script_hash": "e0696b508661",
   "scan_hours": 72,
@@ -23,6 +23,80 @@
           "zone": 1,
           "training_load": 44.590485,
           "decoupling": 12.771756
+        }
+      ],
+      "pedaling_retry": true
+    },
+    {
+      "activity_id": "i215829425",
+      "date": "2026-11-28",
+      "type": "Ride",
+      "name": "Lunch Ride",
+      "interval_summary": [
+        "1x 10s 403w",
+        "1x 18s 383w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1617,
+          "avg_power": 127,
+          "max_power": 719,
+          "avg_hr": 137,
+          "max_hr": 162,
+          "avg_cadence": 70.81653,
+          "zone": 1,
+          "training_load": 15.215085,
+          "decoupling": 1.6296971
+        },
+        {
+          "type": "WORK",
+          "label": "10s@403w94rpm",
+          "duration_secs": 10,
+          "avg_power": 403,
+          "max_power": 566,
+          "avg_hr": 162,
+          "max_hr": 166,
+          "avg_cadence": 94.0,
+          "zone": 7,
+          "training_load": 0.37636,
+          "decoupling": 22.391405
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 332,
+          "avg_power": 138,
+          "max_power": 495,
+          "avg_hr": 153,
+          "max_hr": 175,
+          "avg_cadence": 76.86144,
+          "zone": 2,
+          "training_load": 4.2643557,
+          "decoupling": 6.5672345
+        },
+        {
+          "type": "WORK",
+          "label": "18s@383w68rpm",
+          "duration_secs": 18,
+          "avg_power": 383,
+          "max_power": 479,
+          "avg_hr": 154,
+          "max_hr": 163,
+          "avg_cadence": 68.27778,
+          "zone": 7,
+          "training_load": 0.5408,
+          "decoupling": 13.132329
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 7923,
+          "avg_power": 99,
+          "max_power": 625,
+          "avg_hr": 137,
+          "max_hr": 185,
+          "avg_cadence": 61.946095,
+          "zone": 1,
+          "training_load": 23.611998
         }
       ],
       "pedaling_retry": true
