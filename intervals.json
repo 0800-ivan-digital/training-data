@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:23:58.381968",
+  "generated_at": "2026-12-08T19:40:11.944011",
   "version": "3.112",
   "script_hash": "e0696b508661",
   "scan_hours": 72,
@@ -141,6 +141,28 @@
           "zone": 1,
           "training_load": 36.635746,
           "decoupling": -2.8310788
+        }
+      ],
+      "pedaling_retry": true
+    },
+    {
+      "activity_id": "i220007785",
+      "date": "2026-12-08",
+      "type": "Ride",
+      "name": "Lunch Ride",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4199,
+          "avg_power": 122,
+          "max_power": 989,
+          "avg_hr": 125,
+          "max_hr": 163,
+          "avg_cadence": 71.30412,
+          "zone": 1,
+          "training_load": 48.192383,
+          "decoupling": 7.3097377
         }
       ],
       "pedaling_retry": true
