@@ -1,32 +1,10 @@
 {
-  "generated_at": "2026-12-18T22:26:48.061532",
+  "generated_at": "2026-12-19T01:30:20.398101",
   "version": "3.112",
   "script_hash": "e0696b508661",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i218408452",
-      "date": "2026-12-04",
-      "type": "Ride",
-      "name": "Evening Ride",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 4429,
-          "avg_power": 124,
-          "max_power": 626,
-          "avg_hr": 130,
-          "max_hr": 155,
-          "avg_cadence": 73.058754,
-          "zone": 1,
-          "training_load": 36.760887,
-          "decoupling": 2.008289
-        }
-      ],
-      "pedaling_retry": true
-    },
     {
       "activity_id": "i219705112",
       "date": "2026-12-07",
