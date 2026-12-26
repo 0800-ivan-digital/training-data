@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-22T23:25:53.920277",
+  "generated_at": "2026-12-26T22:40:51.552130",
   "version": "3.112",
   "script_hash": "e0696b508661",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
     {
-      "activity_id": "i220007785",
-      "date": "2026-12-08",
+      "activity_id": "i228193844",
+      "date": "2026-12-26",
       "type": "Ride",
-      "name": "Lunch Ride",
+      "name": "Afternoon Ride",
       "interval_summary": null,
       "intervals": [
         {
           "type": "RECOVERY",
-          "duration_secs": 4199,
-          "avg_power": 122,
-          "max_power": 989,
-          "avg_hr": 125,
-          "max_hr": 163,
-          "avg_cadence": 71.30412,
+          "duration_secs": 4245,
+          "avg_power": 130,
+          "max_power": 452,
+          "avg_hr": 136,
+          "max_hr": 160,
+          "avg_cadence": 72.29134,
           "zone": 1,
-          "training_load": 48.192383,
-          "decoupling": 7.3097377
+          "training_load": 35.605145,
+          "decoupling": -3.153707
         }
       ],
       "pedaling_retry": true
