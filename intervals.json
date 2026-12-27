@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:55:51.534953",
+  "generated_at": "2026-12-27T23:29:34.982286",
   "version": "3.112",
   "script_hash": "e0696b508661",
   "scan_hours": 72,
@@ -23,6 +23,28 @@
           "zone": 1,
           "training_load": 35.605145,
           "decoupling": -3.153707
+        }
+      ],
+      "pedaling_retry": true
+    },
+    {
+      "activity_id": "i228592304",
+      "date": "2026-12-27",
+      "type": "Ride",
+      "name": "Afternoon Ride",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3332,
+          "avg_power": 138,
+          "max_power": 471,
+          "avg_hr": 137,
+          "max_hr": 167,
+          "avg_cadence": 75.399185,
+          "zone": 2,
+          "training_load": 32.1,
+          "decoupling": 5.6991763
         }
       ],
       "pedaling_retry": true
